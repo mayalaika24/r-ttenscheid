@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Poppins;
+  src: url("../src/assets/fonts/Poppins-Regular.ttf");
+}
+@font-face {
+  font-family: Poppins-Semibold;
+  src: url("../src/assets/fonts/Poppins-SemiBold.ttf");
+}
+@font-face {
+  font-family: Poppins-Bold;
+  src: url("../src/assets/fonts/Poppins-Bold.ttf");
+}
+@font-face {
+  font-family: Poppins-Medium;
+  src: url("../src/assets/fonts/Poppins-Medium.ttf");
+}
+@font-face {
+  font-family: Poppins-Extrabold;
+  src: url("../src/assets/fonts/Poppins-ExtraBold.ttf");
+}
+.font-500 {
+  font-family: Poppins-Medium;
+}
+.font-semibold,
+.font-600 {
+  font-family: Poppins-Semibold;
+}
+.font-bold,
+.font-700 {
+  font-family: Poppins-Bold;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #58585a;
+  --light-gray: hsl(0, 0%, 94%);
+  --primary: #0ca6b7;
+  --primary-light: #e9f2fd;
+  --violet: #dfebff;
+  --gray: #eaecf1;
+  --text-color: rgba(86, 115, 125, 1);
+  --yellow: #f1b41e;
+  --navy: #0a1526;
+  --alice-blue: #f5fafb;
+  --block: 80px;
+  --min-block: 16px;
+  --inline: 7%;
+  --custom-w: 1350px;
+  ---form-shadow: 0px 4px 8px 0px #919eab29;
+  --card-shadow: -1.216px 6.894px 25px 0 rgba(0, 0, 0, 0.07);
+  --nav-height: 95px;
+  --swiper-pagination-color: var(--yellow);
+}
+
+@theme inline {
+  --breakpoint-xs: 500px;
+  /* --breakpoint-l:   */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-yellow: var(--yellow);
+  --color-violet: var(--violet);
+  --color-navy: var(--navy);
+  --color-alice-blue: var(--alice-blue);
+  --color-light-blue: var(--light-blue);
+  --color-lighter-blue: var(--lighter-blue);
+  --color-gray: var(--gray);
+  --spacing-block: var(--block);
+  --color-slate-gray: var(--text-color);
+  --spacing-inline: var(--inline);
+  --spacing-custom-w: var(--custom-w);
+  --spacing-nav-height: var(--nav-height);
+  --text-32: 32px;
+  --text-40: 40px;
+  --font-semibold: "Poppins-Semibold";
+  --font-bold: "Poppins-Bold";
+  --spacing-min-block: var(--min-block);
+  --shadow-form: var(--form-shadow);
+  --shadow-card: var(--card-shadow);
+  --font-500: 500;
+}
+
+a {
+  white-space: nowrap;
+}
+
+body {
+  background: var(--background);
+  margin: 0;
+  font-family: Poppins;
+}
+
+* {
+  user-select: none;
+  font-family: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+textarea {
+  resize: none;
+}
+
+.swiper {
+  user-select: none;
+}
+
+.animate-svg {
+  height: calc(100% + 20px);
+  left: 50%;
+  overflow: visible;
+  position: absolute;
+  background-color: transparent;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(100% + 20px);
+  fill: transparent;
+}
+.animate-svg path {
+  stroke-width: 10px;
+  fill: transparent;
+}
+.wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: all 0.3s cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+.is-open {
+  grid-template-rows: 1fr;
+}
+@keyframes drawPath {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.dashed-line {
+  height: 2px;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.1) 50%,
+    transparent 50%
+  );
+  background-size: 16px 2px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+.leaflet-marker-icon.leaflet-div-icon.leaflet-zoom-animated.leaflet-interactive {
+  background-color: transparent;
+  border: none;
+  height: auto;
+}

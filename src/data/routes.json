@@ -1,0 +1,22 @@
+[
+  {
+    "title": "home",
+    "path": "/"
+  },
+  {
+    "title": "about_us",
+    "path": "/about-us"
+  },
+  {
+    "title": "services",
+    "path": "/services"
+  },
+  {
+    "title": "our_philosophy",
+    "path": "/philosophy"
+  },
+  {
+    "title": "contact_us",
+    "path": "/contact-us"
+  }
+]
